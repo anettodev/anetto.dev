@@ -1,8 +1,8 @@
 {
   "username": "anettodev",
-  "fetchedAt": "2026-11-27",
-  "syncedAt": "2026-11-27T01:00:35.600Z",
-  "rank": 1157,
+  "fetchedAt": "2026-11-28",
+  "syncedAt": "2026-11-28T01:00:34.923Z",
+  "rank": 1158,
   "range": {
     "start": "2025-05-17",
     "end": "2026-11-04"
@@ -1889,20 +1889,14 @@
       "clients": []
     },
     "30": {
-      "cost": 505.89,
-      "tokens": 1793155710,
+      "cost": 461.45,
+      "tokens": 1664280063,
       "models": [
         {
           "name": "claude-opus-5-5",
-          "tokens": 1793155710,
-          "cost": 505.89,
-          "shareDelta": 0.0078
-        },
-        {
-          "name": "claude-sonnet-5-5",
-          "tokens": 0,
-          "cost": 0,
-          "shareDelta": -0.0052
+          "tokens": 1664280063,
+          "cost": 461.45,
+          "shareDelta": 0.0029
         },
         {
           "name": "grok-4.7-xhigh-fast",
@@ -1914,15 +1908,21 @@
           "name": "grok-4.7-high-fast",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.0011
+          "shareDelta": -0.001
+        },
+        {
+          "name": "claude-sonnet-5-5",
+          "tokens": 0,
+          "cost": 0,
+          "shareDelta": -0.0003
         }
       ],
       "clients": [
         {
           "name": "claude",
-          "tokens": 1793155710,
-          "cost": 505.89,
-          "shareDelta": 0.0026
+          "tokens": 1664280063,
+          "cost": 461.45,
+          "shareDelta": 0.0025
         },
         {
           "name": "cursor",
