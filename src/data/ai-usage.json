@@ -1,8 +1,8 @@
 {
   "username": "anettodev",
-  "fetchedAt": "2026-12-02",
-  "syncedAt": "2026-12-01T01:00:35.604Z",
-  "rank": 1176,
+  "fetchedAt": "2026-12-03",
+  "syncedAt": "2026-12-03T01:00:26.259Z",
+  "rank": 1191,
   "range": {
     "start": "2025-05-17",
     "end": "2026-11-04"
@@ -1871,7 +1871,7 @@
     {
       "name": "gemini",
       "tokens": 14565111,
-      "cost": 6.68
+      "cost": 6.69
     }
   ],
   "periodDays": [7, 15, 30],
@@ -1889,13 +1889,13 @@
       "clients": []
     },
     "30": {
-      "cost": 102.69,
-      "tokens": 343592018,
+      "cost": 29.44,
+      "tokens": 87122673,
       "models": [
         {
           "name": "claude-opus-5-5",
-          "tokens": 343592018,
-          "cost": 102.69,
+          "tokens": 87122673,
+          "cost": 29.44,
           "shareDelta": 0.0002
         },
         {
@@ -1908,8 +1908,8 @@
       "clients": [
         {
           "name": "claude",
-          "tokens": 343592018,
-          "cost": 102.69,
+          "tokens": 87122673,
+          "cost": 29.44,
           "shareDelta": 0
         }
       ]
