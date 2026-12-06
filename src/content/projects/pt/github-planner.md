@@ -1,6 +1,6 @@
 ---
 # Rascunho de tradução (pt-BR): revisar antes do lançamento (spec §9).
-order: 3
+order: 4
 title: "GitHub Planner"
 status: done
 pinned: false

@@ -1,6 +1,6 @@
 ---
 # Rascunho de tradução (pt-BR): revisar antes do lançamento (spec §9).
-order: 4
+order: 5
 title: "anetto.dev"
 status: done
 pinned: false

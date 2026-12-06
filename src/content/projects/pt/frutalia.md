@@ -1,6 +1,6 @@
 ---
 # Rascunho de tradução (pt-BR): revisar antes do lançamento (spec §9).
-order: 1
+order: 2
 title: "Frutalia"
 status: done
 pinned: true

@@ -1,6 +1,6 @@
 ---
 # Borrador de traducción (es): revisar antes del lanzamiento (spec §9).
-order: 5
+order: 1
 title: "Duorina"
 status: wip
 pinned: true

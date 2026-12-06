@@ -1,6 +1,6 @@
 ---
 # Borrador de traducción (es): revisar antes del lanzamiento (spec §9).
-order: 3
+order: 4
 title: "GitHub Planner"
 status: done
 pinned: false
