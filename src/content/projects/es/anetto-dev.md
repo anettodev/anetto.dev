@@ -1,6 +1,6 @@
 ---
 # Borrador de traducción (es): revisar antes del lanzamiento (spec §9).
-order: 4
+order: 5
 title: "anetto.dev"
 status: done
 pinned: false

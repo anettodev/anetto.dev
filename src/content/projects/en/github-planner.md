@@ -1,5 +1,5 @@
 ---
-order: 3
+order: 4
 title: "GitHub Planner"
 status: done
 pinned: false

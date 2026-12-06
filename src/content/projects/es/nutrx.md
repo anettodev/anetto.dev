@@ -1,6 +1,6 @@
 ---
 # Borrador de traducción (es): revisar antes del lanzamiento (spec §9).
-order: 2
+order: 3
 title: "Nutrx"
 status: done
 pinned: true

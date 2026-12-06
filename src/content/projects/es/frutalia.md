@@ -1,6 +1,6 @@
 ---
 # Borrador de traducción (es): revisar antes del lanzamiento (spec §9).
-order: 1
+order: 2
 title: "Frutalia"
 status: done
 pinned: true

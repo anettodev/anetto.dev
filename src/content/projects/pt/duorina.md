@@ -1,6 +1,6 @@
 ---
 # Rascunho de tradução (pt-BR): revisar antes do lançamento (spec §9).
-order: 5
+order: 1
 title: "Duorina"
 status: wip
 pinned: true

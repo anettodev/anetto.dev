@@ -1,6 +1,6 @@
 ---
 # Rascunho de tradução (pt-BR): revisar antes do lançamento (spec §9).
-order: 2
+order: 3
 title: "Nutrx"
 status: done
 pinned: true
