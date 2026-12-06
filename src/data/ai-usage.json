@@ -1,22 +1,22 @@
 {
   "username": "anettodev",
-  "fetchedAt": "2026-12-05",
-  "syncedAt": "2026-12-05T01:00:26.905Z",
-  "rank": 1200,
+  "fetchedAt": "2026-12-06",
+  "syncedAt": "2026-12-06T01:00:26.532Z",
+  "rank": 1202,
   "range": {
     "start": "2025-05-17",
-    "end": "2026-11-04"
+    "end": "2026-12-05"
   },
   "totals": {
-    "tokens": 15595058242,
-    "cost": 7051.73,
-    "input": 132503875,
-    "output": 52069195,
-    "cacheRead": 15152612426,
-    "cacheWrite": 257784828,
+    "tokens": 15636222440,
+    "cost": 7067.37,
+    "input": 132504271,
+    "output": 52272095,
+    "cacheRead": 15192818658,
+    "cacheWrite": 258539498,
     "reasoning": 87918,
-    "messages": 35513,
-    "activeDays": 198,
+    "messages": 35705,
+    "activeDays": 199,
     "sessions": 4760
   },
   "days": [
@@ -1683,6 +1683,15 @@
       "models": {
         "claude-opus-5-5": 87122673
       }
+    },
+    {
+      "date": "2026-12-05",
+      "tokens": 41164198,
+      "cost": 15.64,
+      "models": {
+        "claude-opus-5-5": 41111192,
+        "claude-haiku-5-5": 53006
+      }
     }
   ],
   "models": [
@@ -1693,8 +1702,8 @@
     },
     {
       "name": "claude-opus-5-5",
-      "tokens": 7948355632,
-      "cost": 2204.19
+      "tokens": 7989466824,
+      "cost": 2219.83
     },
     {
       "name": "cursor-grok-4.6-xhigh-fast",
@@ -1847,6 +1856,11 @@
       "cost": 0.04
     },
     {
+      "name": "claude-haiku-5-5",
+      "tokens": 53006,
+      "cost": 0.01
+    },
+    {
       "name": "composer-1",
       "tokens": 50384523,
       "cost": 0
@@ -1855,8 +1869,8 @@
   "clients": [
     {
       "name": "claude",
-      "tokens": 11954941692,
-      "cost": 4914.26
+      "tokens": 11996105890,
+      "cost": 4929.89
     },
     {
       "name": "cursor",
@@ -1877,22 +1891,88 @@
   "periodDays": [7, 15, 30],
   "periods": {
     "7": {
-      "cost": 0,
-      "tokens": 0,
-      "models": [],
-      "clients": []
+      "cost": 15.64,
+      "tokens": 41164198,
+      "models": [
+        {
+          "name": "claude-opus-5-5",
+          "tokens": 41111192,
+          "cost": 15.63,
+          "shareDelta": null
+        },
+        {
+          "name": "claude-haiku-5-5",
+          "tokens": 53006,
+          "cost": 0.01,
+          "shareDelta": null
+        }
+      ],
+      "clients": [
+        {
+          "name": "claude",
+          "tokens": 41164198,
+          "cost": 15.64,
+          "shareDelta": null
+        }
+      ]
     },
     "15": {
-      "cost": 0,
-      "tokens": 0,
-      "models": [],
-      "clients": []
+      "cost": 15.64,
+      "tokens": 41164198,
+      "models": [
+        {
+          "name": "claude-opus-5-5",
+          "tokens": 41111192,
+          "cost": 15.63,
+          "shareDelta": null
+        },
+        {
+          "name": "claude-haiku-5-5",
+          "tokens": 53006,
+          "cost": 0.01,
+          "shareDelta": null
+        }
+      ],
+      "clients": [
+        {
+          "name": "claude",
+          "tokens": 41164198,
+          "cost": 15.64,
+          "shareDelta": null
+        }
+      ]
     },
     "30": {
-      "cost": 0,
-      "tokens": 0,
-      "models": [],
-      "clients": []
+      "cost": 15.64,
+      "tokens": 41164198,
+      "models": [
+        {
+          "name": "claude-opus-5-5",
+          "tokens": 41111192,
+          "cost": 15.63,
+          "shareDelta": -0.0003
+        },
+        {
+          "name": "claude-haiku-5-5",
+          "tokens": 53006,
+          "cost": 0.01,
+          "shareDelta": 0.0006
+        },
+        {
+          "name": "claude-sonnet-5-5",
+          "tokens": 0,
+          "cost": 0,
+          "shareDelta": -0.0003
+        }
+      ],
+      "clients": [
+        {
+          "name": "claude",
+          "tokens": 41164198,
+          "cost": 15.64,
+          "shareDelta": 0
+        }
+      ]
     }
   },
   "agents": {
