@@ -1,20 +1,14 @@
 # Active Context
 
 ## Current Work Focus
-Customizing the Hugo Coder theme for the personal website, focusing on navigation layout adjustments.
+Push deploys must refresh the AI usage snapshot (`src/data/ai-usage.json`) so `/ai` does not stay stale until the daily cron. Other snapshot refreshes stay on the schedule and on manual runs.
 
 ## Recent Changes
-- Restored the dark mode toggle to the header navigation bar, positioned on the right side.
-- Deleted `layouts/partials/footer-toggle.html`.
-- Updated `layouts/partials/header.html` to include the toggle with nav-right class.
-- Removed partial inclusion from `layouts/_default/baseof.html`.
-- Updated `assets/scss/custom.scss` to remove fixed styles and add right-alignment CSS.
-- Adjusted CSS and HTML order in header to fix toggle appearing on left; now enforced on right via flexbox.
+- `.github/workflows/deploy.yml`: AI usage refresh runs on every deploy, including a push to `main`. The commit step also runs on push and, when `ai-usage.json` changed, pushes `chore(data): refresh AI usage` with `[skip ci]`.
+- Loop guards: `actions/checkout` uses the job `GITHUB_TOKEN` (no PAT), and GitHub does not start workflows for that push. `[skip ci]` covers a future PAT. `continue-on-error` still applies, so a tokscale failure does not fail the deploy. `cancel-in-progress` stays false.
 
 ## Next Steps
-- Verify the toggle is now on the right side using the running local server at http://localhost:62675/.
-- If still not correct, provide feedback for further adjustments.
-- Commit changes once confirmed.
+- Owner reviews and merges the PR, then checks a push deploy refreshes AI usage and does not start a second deploy.
 
 ## Active Decisions
-- Kept the toggle in the navigation for consistency with theme design, using CSS to ensure right alignment. 
+- Only AI usage is unblocked on push. GitHub activity, bookmarks, blog, music, podcasts, and YouTube stay behind `REFRESH`.

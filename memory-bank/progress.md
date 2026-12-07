@@ -1,19 +1,16 @@
 # Progress
 
 ## What Works
-- Basic Hugo site with Coder theme setup.
-- Custom SCSS styles applied, including glassmorphism effects.
-- Dark mode toggle restored to navigation bar, positioned on the right.
-- Resume timeline expanded with earlier professional experiences.
-- Production deployment updated with generated CSS files, resolving 404 errors for coder-dark.css and coder-light.css.
+- Astro site deployed to GitHub Pages (anetto.dev) by `.github/workflows/deploy.yml`.
+- Daily and manual runs refresh the data snapshots, commit changes to `main`, and deploy. A failed refresh does not fail the deploy.
+- A push to `main` now also refreshes AI usage (`npm run ai:refresh` → `src/data/ai-usage.json`) and commits that file when it changed. The commit uses the job `GITHUB_TOKEN` and `[skip ci]`, so it does not start another deploy.
 
 ## What's Left to Build
-- Fill in more detailed content for new resume sections if needed.
-- Add more custom shortcodes or features as needed.
-- Optimize for mobile responsiveness if issues arise.
+- Owner merges the workflow PR and confirms a push deploy publishes fresh tokscale data without a second run.
+- GitHub activity, bookmarks, blog, music, podcasts, and YouTube still refresh only on the daily cron and on manual runs.
 
 ## Current Status
-The site is functional with all recent fixes deployed to production. Dark mode toggle should now work without 404 errors.
+Workflow change is on a branch, not merged. The owner merges and tests.
 
 ## Known Issues
-- None identified yet; monitor production for confirmation. 
+- The daily cron is often delayed for hours by GitHub. That delay is why AI usage refreshes on push. The other snapshots can still lag until the cron runs.
