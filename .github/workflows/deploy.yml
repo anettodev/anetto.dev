@@ -2,11 +2,24 @@
 # the repo's Pages settings, so no CNAME file is needed). It replaces the
 # Hugo deploy.
 #
-# - A push to main deploys exactly what was merged.
-# - The daily run (and a manual run) first refreshes the data snapshots,
-#   commits whatever changed to main, then deploys. A refresh that fails
-#   never blocks the deploy: the site keeps its last committed data.
-#   Commits pushed with the Actions token don't start another run.
+# - A push to main deploys the merge and refreshes the AI usage snapshot
+#   first (src/data/ai-usage.json, from the public tokscale profile). The
+#   other snapshots stay on the daily and manual runs. A merge used to
+#   republish the last committed AI snapshot, and the daily cron is often
+#   hours late, so /ai went stale.
+# - The daily run (and a manual run) refreshes every snapshot, commits
+#   whatever changed to main, then deploys. A push run commits
+#   ai-usage.json when that refresh changed it. A failed refresh never
+#   blocks the deploy (continue-on-error): the site keeps its last good data.
+# - That data commit cannot loop deploys. actions/checkout persists the
+#   job's GITHUB_TOKEN (this file sets no PAT; token defaults to
+#   github.token and persist-credentials defaults to true), and GitHub
+#   does not start a workflow run for a GITHUB_TOKEN push. The commit
+#   message also contains [skip ci], which skips push-triggered workflows
+#   even if that token is later replaced with a PAT or a GitHub App token.
+#   This same run builds and deploys the refreshed tree; the push only
+#   updates main. cancel-in-progress stays false, so a queued run cannot
+#   cancel the deploy that just refreshed.
 #
 # The github-pages environment only accepts deployments from main.
 name: Deploy
@@ -24,6 +37,8 @@ permissions:
   pages: write
   id-token: write
 
+# One Pages deploy at a time, and never cancel the in-progress one: it may
+# already have refreshed AI usage and still needs to publish that build.
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -32,6 +47,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
+      # Schedule and workflow_dispatch only. Push runs skip these steps.
+      # AI usage is the exception and is not gated on REFRESH.
       REFRESH: ${{ github.event_name != 'push' }}
     steps:
       - uses: actions/checkout@v7
@@ -41,15 +58,19 @@ jobs:
           cache: npm
       - run: npm ci
 
-      # Data snapshots (scheduled and manual runs only).
+      # Data snapshots. All of these except AI usage are scheduled and
+      # manual runs only. AI usage also runs on a push to main.
       - name: Refresh GitHub activity
         if: env.REFRESH == 'true'
         continue-on-error: true
         run: npm run github:refresh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Every deploy, including a push to main. Agents stay as committed:
+      # they come from the Mac's tokscale cache, which the runner lacks.
+      # A tokscale failure must not fail the deploy (no partial write; the
+      # script exits before it replaces ai-usage.json).
       - name: Refresh AI usage (agents stay as committed; they come from the Mac)
-        if: env.REFRESH == 'true'
         continue-on-error: true
         run: npm run ai:refresh
       - name: Refresh bookmarks
@@ -80,9 +101,14 @@ jobs:
         run: npm run youtube:refresh
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      # On a push only AI usage ran, so ai-usage.json is the only file that
+      # can change. A rejected push (main moved under us) must not fail the
+      # deploy: this run still builds the refreshed working tree.
+      # [skip ci] is the backup loop guard described in the header.
       - name: Commit refreshed snapshots
-        if: env.REFRESH == 'true'
         continue-on-error: true
+        env:
+          EVENT_NAME: ${{ github.event_name }}
         run: |
           git add -A src/data src/assets public/bookmarks
           if git diff --cached --quiet; then
@@ -91,7 +117,12 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore(data): daily refresh"
+          if [ "$EVENT_NAME" = "push" ]; then
+            subject="chore(data): refresh AI usage"
+          else
+            subject="chore(data): daily refresh"
+          fi
+          git commit -m "$subject" -m "[skip ci]"
           git push
 
       - name: Type check and build
