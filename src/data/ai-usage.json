@@ -1,8 +1,8 @@
 {
   "username": "anettodev",
-  "fetchedAt": "2026-12-15",
+  "fetchedAt": "2026-12-16",
   "syncedAt": "2026-12-15T01:04:15.291Z",
-  "rank": 1214,
+  "rank": 1222,
   "range": {
     "start": "2025-05-17",
     "end": "2026-12-12"
@@ -2139,20 +2139,14 @@
   "periodDays": [7, 15, 30],
   "periods": {
     "7": {
-      "cost": 14.28,
-      "tokens": 27714059,
+      "cost": 2.55,
+      "tokens": 3031807,
       "models": [
         {
           "name": "claude-opus-5-5",
-          "tokens": 27714059,
-          "cost": 14.28,
-          "shareDelta": 0.1059
-        },
-        {
-          "name": "grok-bot-default",
-          "tokens": 0,
-          "cost": 0,
-          "shareDelta": -0.1055
+          "tokens": 3031807,
+          "cost": 2.55,
+          "shareDelta": 0.0015
         },
         {
           "name": "claude-haiku-5-5",
@@ -2164,57 +2158,51 @@
       "clients": [
         {
           "name": "claude",
-          "tokens": 27714059,
-          "cost": 14.28,
-          "shareDelta": 0.1056
-        },
-        {
-          "name": "cursor",
-          "tokens": 0,
-          "cost": 0,
-          "shareDelta": -0.1055
+          "tokens": 3031807,
+          "cost": 2.55,
+          "shareDelta": 0.0013
         }
       ]
     },
     "15": {
-      "cost": 41.11,
-      "tokens": 85505288,
+      "cost": 39.13,
+      "tokens": 82885646,
       "models": [
         {
           "name": "claude-opus-5-5",
           "tokens": 79163025,
           "cost": 36.5,
-          "shareDelta": 0.8878
+          "shareDelta": 0.9329
         },
         {
           "name": "grok-bot-default",
-          "tokens": 6289257,
-          "cost": 4.61,
-          "shareDelta": -0.007
+          "tokens": 3669615,
+          "cost": 2.62,
+          "shareDelta": -0.0538
         },
         {
           "name": "claude-haiku-5-5",
           "tokens": 53006,
           "cost": 0.01,
-          "shareDelta": 0.0002
+          "shareDelta": 0.0003
         },
         {
           "name": "grok-4.7-high-fast",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.5338
+          "shareDelta": -0.5328
         },
         {
           "name": "cursor-grok-4.6-high-fast",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.2953
+          "shareDelta": -0.2947
         },
         {
           "name": "gemini-4-carbon-medium",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.0462
+          "shareDelta": -0.0461
         },
         {
           "name": "composer-2.5-fast",
@@ -2226,7 +2214,7 @@
           "name": "claude-sonnet-5-5-high",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.0013
+          "shareDelta": -0.0012
         },
         {
           "name": "cursor-grok-4.5-low-fast",
@@ -2258,13 +2246,13 @@
           "name": "claude",
           "tokens": 79216031,
           "cost": 36.5,
-          "shareDelta": 0.8878
+          "shareDelta": 0.9329
         },
         {
           "name": "cursor",
-          "tokens": 6289257,
-          "cost": 4.61,
-          "shareDelta": -0.8879
+          "tokens": 3669615,
+          "cost": 2.62,
+          "shareDelta": -0.933
         }
       ]
     },
@@ -2276,7 +2264,7 @@
           "name": "grok-4.7-high-fast",
           "tokens": 439309396,
           "cost": 586.83,
-          "shareDelta": 0.5067
+          "shareDelta": 0.5055
         },
         {
           "name": "cursor-grok-4.6-high-fast",
@@ -2288,7 +2276,7 @@
           "name": "grok-bot-default",
           "tokens": 222424279,
           "cost": 135.59,
-          "shareDelta": 0.1177
+          "shareDelta": 0.1175
         },
         {
           "name": "gemini-4-carbon-medium",
@@ -2300,7 +2288,7 @@
           "name": "claude-opus-5-5",
           "tokens": 79163025,
           "cost": 36.5,
-          "shareDelta": -0.8791
+          "shareDelta": -0.8657
         },
         {
           "name": "composer-2.5-fast",
@@ -2324,7 +2312,7 @@
           "name": "claude-4-5-sonnet",
           "tokens": 436410,
           "cost": 0.29,
-          "shareDelta": -0.0008
+          "shareDelta": -0.0009
         },
         {
           "name": "gemini-3.1-pro",
@@ -2348,7 +2336,7 @@
           "name": "grok-4.7-xhigh-fast",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.0788
+          "shareDelta": -0.0907
         },
         {
           "name": "default",
@@ -2362,13 +2350,13 @@
           "name": "cursor",
           "tokens": 1097714387,
           "cost": 1104.03,
-          "shareDelta": 0.8791
+          "shareDelta": 0.8657
         },
         {
           "name": "claude",
           "tokens": 79216031,
           "cost": 36.5,
-          "shareDelta": -0.8791
+          "shareDelta": -0.8657
         }
       ]
     }
