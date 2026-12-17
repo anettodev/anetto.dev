@@ -1,6 +1,6 @@
 {
   "login": "anettodev",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "total": 1659,
   "weeks": [
     [
@@ -1945,6 +1945,11 @@
       },
       {
         "date": "2026-12-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-17",
         "count": 0,
         "level": 0
       }
