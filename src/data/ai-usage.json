@@ -1,8 +1,8 @@
 {
   "username": "anettodev",
-  "fetchedAt": "2026-12-18",
-  "syncedAt": "2026-12-18T01:00:12.352Z",
-  "rank": 1236,
+  "fetchedAt": "2026-12-19",
+  "syncedAt": "2026-12-19T01:00:12.093Z",
+  "rank": 1244,
   "range": {
     "start": "2025-05-17",
     "end": "2026-12-12"
@@ -2139,30 +2139,10 @@
   "periodDays": [7, 15, 30],
   "periods": {
     "7": {
-      "cost": 2.55,
-      "tokens": 3031807,
-      "models": [
-        {
-          "name": "claude-opus-5-5",
-          "tokens": 3031807,
-          "cost": 2.55,
-          "shareDelta": 0.0015
-        },
-        {
-          "name": "claude-haiku-5-5",
-          "tokens": 0,
-          "cost": 0,
-          "shareDelta": -0.0002
-        }
-      ],
-      "clients": [
-        {
-          "name": "claude",
-          "tokens": 3031807,
-          "cost": 2.55,
-          "shareDelta": 0.0013
-        }
-      ]
+      "cost": 0,
+      "tokens": 0,
+      "models": [],
+      "clients": []
     },
     "15": {
       "cost": 36.5,
