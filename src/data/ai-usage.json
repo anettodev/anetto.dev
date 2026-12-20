@@ -1,8 +1,8 @@
 {
   "username": "anettodev",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-20",
   "syncedAt": "2026-12-19T01:00:12.093Z",
-  "rank": 1244,
+  "rank": 1249,
   "range": {
     "start": "2025-05-17",
     "end": "2026-12-12"
@@ -2145,44 +2145,38 @@
       "clients": []
     },
     "15": {
-      "cost": 36.5,
-      "tokens": 79216031,
+      "cost": 18.67,
+      "tokens": 38051833,
       "models": [
         {
           "name": "claude-opus-5-5",
-          "tokens": 79163025,
-          "cost": 36.5,
-          "shareDelta": 0.9999
-        },
-        {
-          "name": "claude-haiku-5-5",
-          "tokens": 53006,
-          "cost": 0.01,
-          "shareDelta": 0.0003
+          "tokens": 38051833,
+          "cost": 18.67,
+          "shareDelta": 0.9841
         },
         {
           "name": "grok-4.7-high-fast",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.5315
+          "shareDelta": -0.5231
         },
         {
           "name": "cursor-grok-4.6-high-fast",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.294
+          "shareDelta": -0.2893
         },
         {
           "name": "grok-bot-default",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.1228
+          "shareDelta": -0.1209
         },
         {
           "name": "gemini-4-carbon-medium",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -0.046
+          "shareDelta": -0.0453
         },
         {
           "name": "composer-2.5-fast",
@@ -2219,20 +2213,26 @@
           "tokens": 0,
           "cost": 0,
           "shareDelta": 0
+        },
+        {
+          "name": "claude-haiku-5-5",
+          "tokens": 0,
+          "cost": 0,
+          "shareDelta": 0
         }
       ],
       "clients": [
         {
           "name": "claude",
-          "tokens": 79216031,
-          "cost": 36.5,
-          "shareDelta": 0.9999
+          "tokens": 38051833,
+          "cost": 18.67,
+          "shareDelta": 0.9841
         },
         {
           "name": "cursor",
           "tokens": 0,
           "cost": 0,
-          "shareDelta": -1
+          "shareDelta": -0.9841
         }
       ]
     },
