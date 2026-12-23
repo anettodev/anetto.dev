@@ -45,7 +45,7 @@
     "marked": "^18.0.14",
     "prettier": "^3.9.9",
     "prettier-plugin-astro": "^1.1.0",
-    "sanitize-html": "^2.18.0",
+    "sanitize-html": "^2.18.2",
     "sharp": "^0.35.5",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.71.0"
